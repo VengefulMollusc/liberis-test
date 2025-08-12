@@ -1,0 +1,25 @@
+.wrapper {
+    margin: 12px auto;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: white;
+    max-width: 400px;;
+}
+
+.estimator-form {
+    display: flex;
+    flex-direction: column;
+
+    input,
+    button,
+    select {
+        padding: 6px;
+        margin-bottom: 4px;
+        border-radius: 4px;
+    }
+
+    .revenue-inputs {
+        display: flex;
+        flex-direction: column;
+    }
+}

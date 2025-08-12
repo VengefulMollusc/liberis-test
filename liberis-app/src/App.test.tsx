@@ -4,6 +4,6 @@ import App from './App';
 
 test('renders funding estimate text', () => {
   render(<App />);
-  const headerElement = screen.getByText(/Funding estimate/i);
+  const headerElement = screen.getByText(/Funding Estimator/i);
   expect(headerElement).toBeInTheDocument();
 });
